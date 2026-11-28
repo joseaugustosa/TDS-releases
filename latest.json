@@ -1,6 +1,6 @@
 {
-  "versao": "2.67",
-  "notas": "Corrige o cálculo das refeições do dia de chegada: já não usa a tabela Internacional — paga cada refeição (pequeno-almoço/almoço/jantar) pela tabela certa (Ibérico antes de cruzar a fronteira de volta, Nacional depois), mesmo havendo refeições dos dois tipos no mesmo dia.",
-  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.67/TDS-v2.67.apk",
-  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.67"
+  "versao": "2.68",
+  "notas": "Em Definições > Cláusulas, mostra agora o valor calculado de cada domingo/feriado/sábado trabalhado (CL 50ª), por tipo de serviço (Nacional/Ibérico/Internacional), com a fórmula de cálculo por baixo.",
+  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.68/TDS-v2.68.apk",
+  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.68"
 }
