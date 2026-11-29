@@ -1,6 +1,7 @@
 {
-  "versao": "2.68",
-  "notas": "Em Definições > Cláusulas, mostra agora o valor calculado de cada domingo/feriado/sábado trabalhado (CL 50ª), por tipo de serviço (Nacional/Ibérico/Internacional), com a fórmula de cálculo por baixo.",
-  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.68/TDS-v2.68.apk",
-  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.68"
+  "versao": "2.69",
+  "notas": "Reforço de segurança: a atualização verifica agora hash e certificado do APK antes de instalar; o backup é assinado (HMAC) e verificado ao importar; os dados pessoais do condutor ficam cifrados no dispositivo; removida uma permissão desnecessária.",
+  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.69/TDS-v2.69.apk",
+  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.69",
+  "sha256": "6df1dc0f6e305a79077939f2ac0ca2a73a07cb41f57a26e08f07790fe734bbff"
 }
