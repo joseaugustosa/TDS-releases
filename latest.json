@@ -1,7 +1,7 @@
 {
-  "versao": "2.69",
-  "notas": "Reforço de segurança: a atualização verifica agora hash e certificado do APK antes de instalar; o backup é assinado (HMAC) e verificado ao importar; os dados pessoais do condutor ficam cifrados no dispositivo; removida uma permissão desnecessária.",
-  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.69/TDS-v2.69.apk",
-  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.69",
-  "sha256": "6df1dc0f6e305a79077939f2ac0ca2a73a07cb41f57a26e08f07790fe734bbff"
+  "versao": "2.70",
+  "notas": "ID de dispositivo aleatório em vez do fallback fixo; timestamp da licença offline assinado e reverificado periodicamente; backups manuais com cifra opcional por password; corrigido um botão que apagava a escolha manual do mês do recibo.",
+  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.70/TDS-v2.70.apk",
+  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.70",
+  "sha256": "7f7adf069ca5a1fb230d3f35c2bf5e48721ea688720fb62016c9df28d78b2572"
 }
