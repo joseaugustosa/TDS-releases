@@ -1,7 +1,7 @@
 {
-  "versao": "2.70",
-  "notas": "ID de dispositivo aleatório em vez do fallback fixo; timestamp da licença offline assinado e reverificado periodicamente; backups manuais com cifra opcional por password; corrigido um botão que apagava a escolha manual do mês do recibo.",
-  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.70/TDS-v2.70.apk",
-  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.70",
-  "sha256": "7f7adf069ca5a1fb230d3f35c2bf5e48721ea688720fb62016c9df28d78b2572"
+  "versao": "2.71",
+  "notas": "Corrigida a quantidade de refeições no Recibo Mensal Bruto a não bater certo com o valor — um serviço com uma refeição gravada a 0€ continuava a contar no número mostrado. Também: apagar dados de serviços para começar de novo, e exportar separadamente só Definições ou só Serviços.",
+  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.71/TDS-v2.71.apk",
+  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.71",
+  "sha256": "da8c6c9a0203b8998f448f31287296f050486ba0bb67789e616ed201627dc536"
 }
