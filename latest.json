@@ -1,7 +1,7 @@
 {
-  "versao": "2.72",
-  "notas": "Novos botões \"Importar só Definições\" e \"Importar só Serviços\" (recusam um ficheiro de tipo errado). \"Exportar dados\" total ganha um período opcional: filtra serviços, cargas/descargas, ADR e folgas gozadas/por gozar a esse intervalo, mantendo o resto (IRS, calendário, folgas/férias manuais, prémios, Definições) sempre completo.",
-  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.72/TDS-v2.72.apk",
-  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.72",
-  "sha256": "c5f46ad963263ce054d4ecae611a49dc6ee1bc2c73e01a702f34606c7e221823"
+  "versao": "2.73",
+  "notas": "Correção: um dia que é simultaneamente a retomada do serviço (depois de uma pausa de um dia para o outro) e o término do serviço contava as refeições desde a meia-noite, podendo pagar o pequeno-almoço mesmo quando a retomada já era depois da sua janela horária (05h30-07h30). Agora conta-se só o período entre a hora de retomada e a hora de término.",
+  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.73/TDS-v2.73.apk",
+  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.73",
+  "sha256": "7a548ae5c5b8f6022e861493a31e6a9600d04ac8e858548355edc39ef7085a27"
 }
