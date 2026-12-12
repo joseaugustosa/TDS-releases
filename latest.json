@@ -1,7 +1,7 @@
 {
-  "versao": "2.73",
-  "notas": "Correção: um dia que é simultaneamente a retomada do serviço (depois de uma pausa de um dia para o outro) e o término do serviço contava as refeições desde a meia-noite, podendo pagar o pequeno-almoço mesmo quando a retomada já era depois da sua janela horária (05h30-07h30). Agora conta-se só o período entre a hora de retomada e a hora de término.",
-  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.73/TDS-v2.73.apk",
-  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.73",
-  "sha256": "7a548ae5c5b8f6022e861493a31e6a9600d04ac8e858548355edc39ef7085a27"
+  "versao": "2.74",
+  "notas": "Nova funcionalidade: dedução por dias de baixa médica/licença de parentalidade. Introduz o número de dias no Recibo Mensal Bruto e o valor (valor ÷ 30 × dias) é subtraído ao Salário base, Complemento CL 59ª, Cláusula 61ª, Trabalho noturno CL 63ª e Ajuda TIR CL 64ª. Folga/Feriado CL 50ª e os duodécimos mantêm o valor cheio.",
+  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.74/TDS-v2.74.apk",
+  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.74",
+  "sha256": "de434669481cc058ccb93e7d70d4f5239179364ffe8a25d8889cad2112113218"
 }
