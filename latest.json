@@ -1,7 +1,7 @@
 {
-  "versao": "2.74",
-  "notas": "Nova funcionalidade: dedução por dias de baixa médica/licença de parentalidade. Introduz o número de dias no Recibo Mensal Bruto e o valor (valor ÷ 30 × dias) é subtraído ao Salário base, Complemento CL 59ª, Cláusula 61ª, Trabalho noturno CL 63ª e Ajuda TIR CL 64ª. Folga/Feriado CL 50ª e os duodécimos mantêm o valor cheio.",
-  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.74/TDS-v2.74.apk",
-  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.74",
-  "sha256": "de434669481cc058ccb93e7d70d4f5239179364ffe8a25d8889cad2112113218"
+  "versao": "2.75",
+  "notas": "Melhoria no desconto por dias de baixa/licença: cada rubrica afetada (Salário base, Complemento CL 59ª, Cláusula 61ª, Trabalho noturno CL 63ª, Ajuda TIR CL 64ª) mostra agora o seu próprio valor já descontado e, por baixo, quanto foi descontado — no Recibo Bruto, no Líquido e nas exportações.",
+  "urlApk": "https://github.com/joseaugustosa/TDS-releases/releases/download/v2.75/TDS-v2.75.apk",
+  "urlPagina": "https://github.com/joseaugustosa/TDS-releases/releases/tag/v2.75",
+  "sha256": "2dfd4db5ddd1717530f0905c862c4fdf23277a7c7f9c44245d5f08b634bf729c"
 }
